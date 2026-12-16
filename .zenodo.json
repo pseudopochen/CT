@@ -1,0 +1,9 @@
+{
+  "title": "CT: 3D hybrid learned primal-dual reconstruction for helical CT (code and weights)",
+  "upload_type": "software",
+  "description": "Inference code and trained weights (two seeds) for a three-dimensional learned primal-dual reconstructor trained on measured helical chest CT projections (GE and Siemens) from the Mayo Clinic LDCT-and-Projection-Data set. Code: MIT; weights: CC BY 4.0. Research use only; not a medical device. See MODEL_CARD.md.",
+  "creators": [{"name": "Chen, Po", "affiliation": "University of Wyoming"}],
+  "license": "MIT",
+  "keywords": ["computed tomography", "learned reconstruction", "learned primal-dual", "helical CT", "low-dose CT", "deep learning"],
+  "related_identifiers": [{"identifier": "10.7937/9npb-2637", "relation": "isDerivedFrom", "scheme": "doi", "resource_type": "dataset"}]
+}

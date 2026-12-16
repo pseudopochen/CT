@@ -50,5 +50,5 @@ Reconstruction took under 5 s per slab on the test GPUs.
 ## Data and licence
 
 Training data: Mayo Clinic LDCT-and-Projection-Data, The Cancer Imaging Archive, doi:10.7937/9npb-2637, CC BY 4.0.
-No patient data are distributed here. Code: MIT. Weights: released under CC BY 4.0 with attribution to this repository,
+No patient data are distributed here. Code: MIT. Weights (`weights/`): released under CC BY 4.0 with attribution to this repository,
 the paper and the data set.

@@ -3,4 +3,4 @@ __pycache__/
 *.egg-info/
 *.npz
 *.pt
-!weights/**/*.json
+!weights/*/*.pt

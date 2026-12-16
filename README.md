@@ -42,7 +42,7 @@ Output: `<out>/recon.npz` with `hu` (slabs × n × n, HU, float32), `zc` (slab c
 `pixel_spacing_mm`, `recon_diameter_mm`, and `<out>/recon.json` with run metadata and timings.
 Options: `--max-slabs N`, `--zc z1,z2,...` (specific slab centres), `--amp fp32`, `--pad none`.
 
-**Weights:** the trained checkpoints (`weights/zsd2/`, `weights/zsd3/`) will be released with the paper.
+**Weights:** `weights/zsd2/` and `weights/zsd3/` (two training seeds, epoch 629; CC BY 4.0, see [`weights/README.md`](weights/README.md)).
 
 Each checkpoint directory must contain its `same_rays.json` (the model's ray-selection convention); the geometry
 convention is read from the checkpoint itself.

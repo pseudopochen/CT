@@ -20,3 +20,8 @@ compared with the research driver on the same slabs, in one job on one GPU (NVID
 Verdict: **PASS (bitwise)**.
 
 Reconstruction time in this run: about 1.6–2.1 s per slab on the H100 (after a one-off scan setup of about 30–40 s).
+
+**Weights (2026-12-16).** The released checkpoints keep only the network weights and the eight settings the loader reads
+(no optimiser, scheduler or random-number state, no file paths). Through this package, each released checkpoint (`zsd2`,
+`zsd3`, epoch 629) reproduced the original training checkpoint **bit for bit** (max |ΔHU| = 0) on the same 4 patients × 6
+slabs, with no GPU out-of-memory messages.

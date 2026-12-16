@@ -1,0 +1,21 @@
+{
+ "same_rays": true,
+ "scan_cache": true,
+ "target_planes": 35,
+ "grid": "cgls_system(s, J, 'same', 500): 500 mm x zc+-17.5 mm, dz 1, 35 planes",
+ "mask": "bowl_ge.contained rc 250",
+ "target": "store nz_t planes (centre selection)",
+ "bowl": "not applied",
+ "z_free": true,
+ "target_mode": "hybrid",
+ "hyb_support": "ref-circle",
+ "z_draw": "lds",
+ "z_profile": "b5",
+ "ext_w": 1.0,
+ "ext_taper_mm": 5.0,
+ "ext_corr": true,
+ "hyb_seam": "si",
+ "hyb_seam_mm": 10.0,
+ "hyb_seam_px": "all",
+ "hyb_corners": true
+}
