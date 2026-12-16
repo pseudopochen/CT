@@ -6,6 +6,9 @@ authors:
     given-names: Po
     affiliation: "University of Wyoming"
 license: MIT
+version: "0.1"
+doi: 10.5281/zenodo.25303319
+date-released: 2026-12-16
 repository-code: "https://github.com/pseudopochen/CT"
 references:
   - type: dataset

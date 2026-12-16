@@ -1,5 +1,7 @@
 # CT — 3D hybrid learned primal-dual reconstruction for helical CT
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25303319.svg)](https://doi.org/10.5281/zenodo.25303319)
+
 Inference code and (from the paper's release) model weights for a **three-dimensional learned primal-dual (LPD)
 reconstructor** trained on *measured* helical chest CT projections from two vendors (GE and Siemens) in the Mayo Clinic
 LDCT-and-Projection-Data set.
@@ -55,7 +57,8 @@ driver on four test patients (two per vendor): see [`VALIDATION.md`](VALIDATION.
 
 ## Citing
 
-If you use this code or the weights, please cite the paper (see [`CITATION.cff`](CITATION.cff)) and the data set:
+If you use this code or the weights, please cite this release, doi:[10.5281/zenodo.25303319](https://doi.org/10.5281/zenodo.25303319)
+(v0.1; see [`CITATION.cff`](CITATION.cff)), the paper once published, and the data set:
 
 > McCollough C, Chen B, Holmes III D R, Duan X, Yu Z, Yu L, Leng S, Fletcher J. Low Dose CT Image and Projection Data
 > (LDCT-and-Projection-data) (Version 8) [dataset]. The Cancer Imaging Archive. https://doi.org/10.7937/9npb-2637
