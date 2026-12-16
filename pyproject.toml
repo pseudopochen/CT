@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hlpd"
+version = "0.1.0"
+description = "3D hybrid learned primal-dual reconstruction for helical CT (research use only)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "torch>=2.1", "pydicom>=2.3", "odl>=1.0"]
+# astra-toolbox (GPL-3.0, CUDA build) must be installed separately: conda install -c astra-toolbox -c nvidia astra-toolbox
+
+[tool.setuptools.packages.find]
+include = ["hlpd*"]
+
+[tool.setuptools.package-data]
+"hlpd._core" = ["docs/*.txt"]

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software or its weights, please cite it as below, and cite the LDCT-and-Projection-Data set."
+title: "CT: 3D hybrid learned primal-dual reconstruction for helical CT"
+authors:
+  - family-names: Chen
+    given-names: Po
+    affiliation: "University of Wyoming"
+license: MIT
+repository-code: "https://github.com/pseudopochen/CT"
+references:
+  - type: dataset
+    title: "Low Dose CT Image and Projection Data (LDCT-and-Projection-data) (Version 8)"
+    doi: "10.7937/9npb-2637"
+    publisher:
+      name: "The Cancer Imaging Archive"
+    authors:
+      - family-names: McCollough
+        given-names: Cynthia
+      - family-names: Chen
+        given-names: Baiyu
+      - family-names: Holmes III
+        given-names: David R
+      - family-names: Duan
+        given-names: Xinhui
+      - family-names: Yu
+        given-names: Zhicong
+      - family-names: Yu
+        given-names: Lifeng
+      - family-names: Leng
+        given-names: Shuai
+      - family-names: Fletcher
+        given-names: Joel
